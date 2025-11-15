@@ -1,0 +1,11 @@
+C:\workbench\hr_system\backend\HRSystem.Shared\bin\Debug\net9.0\HRSystem.Shared.deps.json
+C:\workbench\hr_system\backend\HRSystem.Shared\bin\Debug\net9.0\HRSystem.Shared.dll
+C:\workbench\hr_system\backend\HRSystem.Shared\bin\Debug\net9.0\HRSystem.Shared.pdb
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\HRSystem.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\HRSystem.Shared.AssemblyInfoInputs.cache
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\HRSystem.Shared.AssemblyInfo.cs
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\HRSystem.Shared.csproj.CoreCompileInputs.cache
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\HRSystem.Shared.dll
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\refint\HRSystem.Shared.dll
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\HRSystem.Shared.pdb
+C:\workbench\hr_system\backend\HRSystem.Shared\obj\Debug\net9.0\ref\HRSystem.Shared.dll

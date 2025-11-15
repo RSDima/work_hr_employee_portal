@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "w6IRtoFDAMg=",
+  "success": true,
+  "projectFilePath": "C:\\workbench\\hr_system\\backend\\HRSystem.Services.Authentication\\HRSystem.Services.Authentication.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ZBOOK154G5\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\ZBOOK154G5\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
